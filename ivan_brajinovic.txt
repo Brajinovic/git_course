@@ -1,0 +1,1000 @@
+ 1220  ls
+ 1221  touch parallel_shit
+ 1222  rm parallel_shit 
+ 1223  mkdir parallel_shit
+ 1224  cd parallel_shit/
+ 1225  mkdir lv1
+ 1226  cd lv1/
+ 1227  cd task0/
+ 1228  ls
+ 1229  ls src/
+ 1230  cd src/
+ 1231  rm keyboard_input_controller.c draw.c 
+ 1232  cd include/
+ 1233  ls
+ 1234  rm *
+ 1235  ls
+ 1236  cd ..
+ 1237  cd bin/
+ 1238  ls
+ 1239  rm *
+ 1240  cd ..
+ 1241  ls
+ 1242  make compile 
+ 1243  sudo apt-get install libmpi-dev 
+ 1244  sudo apt-get search mpi
+ 1245  sudo apt-get search bdv
+ 1246  sudo apt search mpi
+ 1247  sudo apt search libmpi
+ 1248  sudo apt-get install mpi-default-dev
+ 1249  ls
+ 1250  cd ..
+ 1251  ls
+ 1252  cp task0 mpi_test
+ 1253  cp task0 mpi_test -rf
+ 1254  cd mpi_test/
+ 1255  subl .
+ 1256  make compile 
+ 1257  cd ..
+ 1258  mv task0 openMP -r
+ 1259  mv task0 openMP
+ 1260  ls
+ 1261  cd mpi_test/
+ 1262  make compile 
+ 1263  cd /dev/
+ 1264  ls
+ 1265  cd Desktop/
+ 1266  ls
+ 1267  cd ..
+ 1268  ls
+ 1269  ls  Downloads/
+ 1270  cd /home
+ 1271  ls
+ 1272  cd lost+found/
+ 1273  sudo cd lost+found/
+ 1274  cd braja/
+ 1275  ls
+ 1276  cd Downloads/
+ 1277  ls
+ 1278  ls *.pdf
+ 1279  cd Documents/ferit/mive
+ 1280  mkdir Documents/ferit/mive
+ 1281  cd Documents/ferit/mive/
+ 1282  git init
+ 1283  gh repo clone Mive82/psa-pcb
+ 1284  git repo clone Mive82/psa-pcb
+ 1285  gh
+ 1286  sudo apt install gh
+ 1287  gh repo clone Mive82/psa-pcb
+ 1288  git clone Mive82/psa-pcb
+ 1289  git clone https://github.com/Mive82/psa-pcb.git
+ 1290  git status
+ 1291  git branch
+ 1292  ls -la
+ 1293  cd ..
+ 1294  git clone https://github.com/Mive82/psa-pcb.git
+ 1295  cd psa-pcb/
+ 1296  ls
+ 1297  git status
+ 1298  git checkout -b ib_pcb_v2
+ 1299  git remote add origin https://github.com/Mive82/psa-pcb.git
+ 1300  git remote 
+ 1301  git remote list
+ 1302  git remote get-url
+ 1303  git remote get-url origin
+ 1304  git push origin ib_pcb_v2 
+ 1305  cd ..
+ 1306  git clone github.com:Mive82/psa-pcb.git
+ 1307  rm -rf psa-pcb/
+ 1308  git clone github.com:Mive82/psa-pcb.git
+ 1309  git clone git@github.com:Mive82/psa-pcb.git
+ 1310  ls
+ 1311  git checkout -b ib_intro
+ 1312  ls
+ 1313  cd psa-pcb/
+ 1314  ls
+ 1315  git checkout -b ib_intro
+ 1316  git status
+ 1317  ls
+ 1318  subl .
+ 1319  git status
+ 1320  git add README.md 
+ 1321  git push origin ib_intro 
+ 1322  git status
+ 1323  sudo add-apt-repository --yes ppa:kicad/kicad-9.0-releases
+ 1324  sudo apt update
+ 1325  sudo apt install --install-recommends kicad
+ 1326  apt --fix-broken install
+ 1327  sudo apt --fix-broken install
+ 1328  sudo apt remove kicad
+ 1329  sudo apt install --install-recommends kicad
+ 1330  sudo apt --fix-broken install
+ 1331  apt install --mark-auto libngspice0
+ 1332  sudo apt install --mark-auto libngspice0
+ 1333  sudo  apt install ngspice
+ 1334  sudo apt install --install-recommends kicad
+ 1335  cd bom/
+ 1336  firefox ibom.html 
+ 1337  cd ..
+ 1338  mkdir Datasheets
+ 1339  ls
+ 1340  mv doc7601.pdf Datasheets/
+ 1341  git status
+ 1342  git add README.md 
+ 1343  git add peugeot_projekt.kicad_pro 
+ 1344  git add Datasheets/
+ 1345  ls
+ 1346  git status
+ 1347  ls
+ 1348  git checkout master
+ 1349  git branch -m ib_intro ib_dev
+ 1350  git checkout ib_dev 
+ 1351  ls
+ 1352  git status
+ 1353  mkdir Images
+ 1354  mkdir KiCad
+ 1355  mkdir Documentation
+ 1356  git status
+ 1357  git add *
+ 1358  git commit -m "changed repo structure"
+ 1359  git push origin ib_dev 
+ 1360  git status
+ 1361  git add *
+ 1362  git status
+ 1363  git add -- *
+ 1364  git status
+ 1365  git rm LICENCE 
+ 1366  git status
+ 1367  git rm *
+ 1368  ls
+ 1369  git status
+ 1370  git rm fp-lib-table lib/*
+ 1371  git status
+ 1372  git rm peugeot_projekt*
+ 1373  git rm sym-lib-table 
+ 1374  git status
+ 1375  git --amend --no-edit
+ 1376  git -amend --no-edit
+ 1377  git commit --amend --no-edit
+ 1378  git push origin ib_dev 
+ 1379  git pull origin ib_dev 
+ 1380  git status
+ 1381  git log
+ 1382  ls -a
+ 1383  ls -la
+ 1384  gitk
+ 1385  sudo apt install gitk
+ 1386  gitk
+ 1387  git config pull.ff only
+ 1388  git pull origin ib_dev 
+ 1389  ls
+ 1390  git push origin ib_dev 
+ 1391  git pull
+ 1392  git pull origin ib_dev 
+ 1393  git config pull.rebase true
+ 1394  git pull origin ib_dev 
+ 1395  cd ..
+ 1396  rm -rf psa-pcb/
+ 1397  git clone git@github.com:Mive82/psa-pcb.git
+ 1398  cd psa-pcb/
+ 1399  git branch
+ 1400  git checkout ib_dev 
+ 1401  ls
+ 1402  mkdir Documentation
+ 1403  cd Documentation/
+ 1404  touch tss446633.txt
+ 1405  cd ..
+ 1406  subl .
+ 1407  cd ..
+ 1408  ls
+ 1409  cd parallel_shit/
+ 1410  ls
+ 1411  mkdir lv2
+ 1412  cd lv2/
+ 1413  ls
+ 1414  ls ../lv1
+ 1415  touch Makefile
+ 1416  touch 1_task.c
+ 1417  nano Makefile 
+ 1418  subl .
+ 1419  make compile 
+ 1420  make set_threads N_THREADS=2
+ 1421  export OMP_NUM_THREADS=2
+ 1422  make compile 
+ 1423  export OMP_NUM_THREADS=1
+ 1424  make compile 
+ 1425  export OMP_NUM_THREADS=4
+ 1426  make compile 
+ 1427  export OMP_NUM_THREADS=8
+ 1428  make compile 
+ 1429  export OMP_NUM_THREADS=4
+ 1430  make compile 
+ 1431  export OMP_NUM_THREADS=4
+ 1432  make compile 
+ 1433  export OMP_NUM_THREADS=1
+ 1434  make compile 
+ 1435  cd ..
+ 1436  ls
+ 1437  cd lv2/
+ 1438  ls
+ 1439  cd ../..
+ 1440  ls
+ 1441  cd ..
+ 1442  ls
+ 1443  cd ..
+ 1444  ls
+ 1445  cd avr/
+ 1446  ls
+ 1447  cd doc/
+ 1448  ls
+ 1449  cd source/
+ 1450  ls
+ 1451  cd ..
+ 1452  subl .
+ 1453  firefox build/html/index.html 
+ 1454  firefox
+ 1455  firefox build/html/index.html 
+ 1456  chromium index.html
+ 1457  ls
+ 1458  ls build/html/
+ 1459  chromium build/html/index.html 
+ 1460  firefox build/html/index.html 
+ 1461  cat Makefile 
+ 1462  make html
+ 1463  sudo apt search sphinx-build
+ 1464  pip3 install python3-sphinxcontrib.apidoc
+ 1465  sudo apt install python3-sphinx
+ 1466  make html
+ 1467  ping 8.8.8.8
+ 1468  pwd
+ 1469  cd Documents/
+ 1470  ls
+ 1471  cd ferit/
+ 1472  ls
+ 1473  cd drs/
+ 1474  ls
+ 1475  cd vga_controller/
+ 1476  ls
+ 1477  subl .
+ 1478  ping 8.8.8.8
+ 1479  cd Documents/ferit/psa-pcb/
+ 1480  ls -la
+ 1481  git branch
+ 1482  git checkout master 
+ 1483  git add *
+ 1484  git status
+ 1485  git checkout master
+ 1486  git stash -m "created subpages"
+ 1487  git status
+ 1488  git checkout master 
+ 1489  git checkout ib_dev 
+ 1490  git stash list
+ 1491  git stash apply
+ 1492  sudo apt install discord
+ 1493  sudo snap install discord
+ 1494  cd Documents/ferit/
+ 1495  ls
+ 1496  mkdir oop
+ 1497  cd oop
+ 1498  mkdir py_lv1
+ 1499  cd py_lv1/
+ 1500  ls -l
+ 1501  ls -la
+ 1502  touch main.py
+ 1503  subl .
+ 1504  python3 main.py 
+ 1505  dir
+ 1506  pwd
+ 1507  python3 main.py 
+ 1508  sudo add-apt-repository ppa:tomtomtom/yt-dlp
+ 1509  sudo apt update 
+ 1510  sudo apt install yt-dlp
+ 1511  cd Documents/
+ 1512  yt-dlp https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11 -o "mahirIAlma.mp3" 
+ 1513  yt-dlp https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11 -o "mahirIAlma.mp3" --audio-multistreams -f MP3
+ 1514  ls
+ 1515  rm Mahir\ I\ Alma\ \[w-AEY-9g7iM\].webm 
+ 1516  ls
+ 1517  yt-dlp -f mp3 -o mahirIAlma https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1518  yt-dlp --list-formats
+ 1519  yt-dlp --list-formats mahirIAlma https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1520  yt-dlp -f channel_id=150 mp4 mahirIAlma https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1521  yt-dlp -channel_id=150 mahirIAlma https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1522  t-dlp -channel_id=150 -t mp3 https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1523  yt-dlp -channel_id=150 -t mp3 https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1524  yt-dlp -o "id:150" -t mp3 https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1525  yt-dlp -t mp3 https://www.youtube.com/watch?v=w-AEY-9g7iM&list=RDlMD0k5vfeZk&index=11
+ 1526  pwd
+ 1527  sublime .
+ 1528  subl .
+ 1529  ls
+ 1530  ./mat
+ 1531  sudo chmod matlab 777
+ 1532  sudo chmod 777 matlab
+ 1533  ./matlab
+ 1534  sudo ./matlab
+ 1535  ls -la
+ 1536  sudo chmod 777 matlab
+ 1537  ls -la
+ 1538  cd /media/braja/Ablje/
+ 1539  ls
+ 1540  ls -l
+ 1541  cd ..
+ 1542  ls
+ 1543  cd ..
+ 1544  ls
+ 1545  cd ..
+ 1546  ls
+ 1547  cd dev
+ 1548  ls
+ 1549  cd matlab/
+ 1550  ls
+ 1551  cd bin/
+ 1552  ls
+ 1553  ls -la
+ 1554  sudo chmod 777 matlab
+ 1555  ls -la
+ 1556  c d..
+ 1557  cd ..
+ 1558  ls
+ 1559  cd ..
+ 1560  ls -la
+ 1561  cd matlab/
+ 1562  ls -la
+ 1563  cd bin
+ 1564  ls -la
+ 1565  cd ..
+ 1566  ls
+ 1567  cd Ablje1
+ 1568  ls
+ 1569  ls ../Ablje
+ 1570  ls -la
+ 1571  cd matlab/
+ 1572  ls
+ 1573  ls -la
+ 1574  cd bin
+ 1575  ls
+ 1576  ls -la
+ 1577  sudo chmod 777 worker
+ 1578  ls -la
+ 1579  cd ..
+ 1580  pdw
+ 1581  ls -la
+ 1582  sudo chmod 777 matlab/
+ 1583  ls -la
+ 1584  cd ..
+ 1585  ls -la
+ 1586  cd ..
+ 1587  ls -la
+ 1588  sudo chown braja braja
+ 1589  ls -la
+ 1590  cd braja
+ 1591  cd Ablje1
+ 1592  ls
+ 1593  ls -la
+ 1594  sudo chmod 777 matlab
+ 1595  ls -la
+ 1596  ls -la ..
+ 1597  sudo chmod 777 ../Ablje1
+ 1598  ls -la ..
+ 1599  ls -la
+ 1600  ls
+ 1601  ls -la
+ 1602  sudo chown root matlab/
+ 1603  sudo chown braja matlab/
+ 1604  ls -la
+ 1605  sudo chmod 777 matlab/ -r
+ 1606  sudo chmod 777 matlab/
+ 1607  ls -la
+ 1608  sudo chmod 777 calimanesti/
+ 1609  ls -la
+ 1610  cd ..
+ 1611  ls -la
+ 1612  cd ..
+ 1613  ls -la
+ 1614  sudo chmod 777 braja
+ 1615  ls -la
+ 1616  cd braja
+ 1617  ls
+ 1618  ls -la
+ 1619  sudo chmod 777 Ablje1
+ 1620  ls -la
+ 1621  cd util
+ 1622  ls
+ 1623  cd ..
+ 1624  make pdf
+ 1625  cd ..
+ 1626  cd documentation/
+ 1627  make pdf
+ 1628  cd documentation/
+ 1629  make pdf
+ 1630  D
+ 1631  make pdf
+ 1632  main pdf
+ 1633  make pdf
+ 1634  sudo apt update
+ 1635  sudo apt install openssh-server
+ 1636  pwd
+ 1637  ls
+ 1638  cd Documents/
+ 1639  ls
+ 1640  scp ferit/ braja@192.168.1.116:/home/braja/Documents
+ 1641  scp -r ferit/ braja@192.168.1.116:/home/braja/Documents
+ 1642  sudo apt-get update
+ 1643  sudo apt-get -y install podman
+ 1644  podman run --name basic_httpd -dt -p 8080:80/tcp docker.io/nginx
+ 1645  podman ps
+ 1646  podman inspect
+ 1647  podman inspect basic_httpd 
+ 1648  podman top basic_httpd 
+ 1649  podman ps
+ 1650  podman
+ 1651  podman run
+ 1652  podman run --name basic_httpd -dt -p 8080:80/tcp docker.io/nginx
+ 1653  podman inspect basic_httpd 
+ 1654  podman ps
+ 1655  podman ps -a
+ 1656  ifconfig
+ 1657  podman ps
+ 1658  podman ps -la
+ 1659  ncap
+ 1660  sudo apt install ncap
+ 1661  sudo apt search ncap
+ 1662  sudo apt install ncaptool
+ 1663  podman ps
+ 1664  podman ps -la
+ 1665  ifconfig
+ 1666  podman -a
+ 1667  podman ps -a
+ 1668  podman stop 9b315b8fa7cb
+ 1669  podman ps -a
+ 1670  podman rm basic_httpd
+ 1671  podman ps -a
+ 1672  cd Documents
+ 1673  mkdir podmanContainer
+ 1674  cd podmanContainer/
+ 1675  touch  Containerfile
+ 1676  subl .
+ 1677  pip search sqlit
+ 1678  pip search sqlite
+ 1679  pip3 search sqlite
+ 1680  pip3 install sqlite
+ 1681  pip3 install sq3lite
+ 1682  pip3 install sqlite3
+ 1683  mkdir src
+ 1684  cd src/
+ 1685  touch main.py
+ 1686  podman build -t pythonEnv .
+ 1687  podman build -t python_env .
+ 1688  ls
+ 1689  cd ..
+ 1690  podman build -t python_env .
+ 1691  podman images
+ 1692  podman run python_env testing-python
+ 1693  podman run 
+ 1694  podman run python_env:latest 
+ 1695  podman build -t python_env .
+ 1696  podman run python_env:latest 
+ 1697  podman build -t python_env .
+ 1698  podman run python_env:latest 
+ 1699  subl .
+ 1700  podman build -t python_env .
+ 1701  podman run python_env:latest 
+ 1702  podman build -t python_env .
+ 1703  podman run python_env:latest 
+ 1704  podman run python_env:latest -d
+ 1705  podman run -d python_env:latest 
+ 1706  docker ps
+ 1707  podman ps
+ 1708  podman ps -la
+ 1709  podman exec it 9c8ffc5c718c
+ 1710  podman exec -it 9c8ffc5c718c
+ 1711  podman exec -it 9c8ffc5c718c /bin/bash
+ 1712  podman run python_env:latest 
+ 1713  podman run -d python_env:latest 
+ 1714  podman exec -it 9c8ffc5c718c /bin/bash
+ 1715  docker ps
+ 1716  podman ps
+ 1717  podman ps -ls
+ 1718  podman ps -la
+ 1719  clear
+ 1720  podman run python_env:latest 
+ 1721  podmal ls
+ 1722  podman ls
+ 1723  podman containers
+ 1724  podman container
+ 1725  podman container show
+ 1726  podman container list
+ 1727  podman ps -la
+ 1728  podman ps -l
+ 1729  podman ps -a
+ 1730  cd Documents/
+ 1731  ls
+ 1732  cd ferit/
+ 1733  ls
+ 1734  cd oop/
+ 1735  l
+ 1736  ls
+ 1737  cd ..
+ 1738  ls
+ 1739  cd podmanContainer
+ 1740  ls
+ 1741  podman container
+ 1742  podman conteiner
+ 1743  podman ps
+ 1744  podman ls
+ 1745  podman ps -la
+ 1746  podman container show
+ 1747  podman run python_env:latest 
+ 1748  ls src
+ 1749  subl
+ 1750  podman build -t python_env .
+ 1751  podman run python_env:latest 
+ 1752  podman logs -f 
+ 1753  podman logs -f python_env
+ 1754  podman container list
+ 1755  podman ps
+ 1756  podman ps -la
+ 1757  podman logs -f vibrant_hawking 
+ 1758  podman build -t python_env .
+ 1759  podman logs -f vibrant_hawking 
+ 1760  podman run python_env:latest 
+ 1761  podman build -t python_env .
+ 1762  podman run python_env:latest 
+ 1763  podman logs -f vibrant_hawking 
+ 1764  podman build -t python_env .
+ 1765  podman run python_env:latest 
+ 1766  podman build -t python_env .
+ 1767  podman run python_env:latest 
+ 1768  ifconfig
+ 1769  ..
+ 1770  cd ..
+ 1771  ls
+ 1772  cd ..
+ 1773  ls
+ 1774  sudo apt install yt-dlp
+ 1775  yt-dlp mater vam jebem
+ 1776  yt-dlp --default-search
+ 1777  yt-dlp --help
+ 1778  yt-dlp mater vam jebem
+ 1779  yt-dlp "ytsearch:mater+vam+jebem"
+ 1780  yt-dlp "spotifysearch:mater+vam+jebem"
+ 1781  yt-dlp --help
+ 1782  yt-dlp https://open.spotify.com/track/3rdL4FK3yU2cCg2pZBkLqk
+ 1783  yt-dlp -f bestaudio --extract-audio --audio-format mp3 "https://open.spotify.com/track/3rdL4FK3yU2cCg2pZBkLqk"
+ 1784  yt-dlp "ytsearch:matervamjebem"
+ 1785  pwd
+ 1786  ls
+ 1787  rm Edo\ Maajka\ -\ Mater\ vam\ jebem\ \(Official\ Video\)\ \[I1DKxz0DrIc\].webm 
+ 1788  ls
+ 1789  scp 
+ 1790  ifconfig
+ 1791  ls
+ 1792  scp drs.zip braja@192.168.1.116:C:\Users\braja\
+ 1793  scp drs.zip BRAJA@192.168.1.116:C:\Users\braja\
+ 1794  scp drs.zip braja@192.168.1.116:C:\Users\braja\
+ 1795  ifconfig
+ 1796  scp drs.zip braja@192.168.1.116:C:\Users\braja\
+ 1797  scp drs.zip braja@192.168.1.51:C:\Users\braja\
+ 1798  scp drs.zip braja@192.168.1.51:C:\Users\braja\.
+ 1799  ping 8.8.8.8
+ 1800  python3
+ 1801  tty
+ 1802  clear
+ 1803  screen /dev/ttyaACM0 115200
+ 1804  screen /dev/ttyACM0 115200
+ 1805  clear
+ 1806  screen /dev/ttyACM0 115200
+ 1807  ls /dev/tty
+ 1808  screen /dev/ttyACM0 115200
+ 1809  ls /dev/tty
+ 1810  screen /dev/ttyACM0 115200
+ 1811  /de/dev/tty
+ 1812  screen /dev/ttyACM0 115200
+ 1813  make pdf
+ 1814  q
+ 1815  make pdf
+ 1816  q
+ 1817  make pdf
+ 1818  fg
+ 1819  q
+ 1820  make pdf
+ 1821  q
+ 1822  make pdf
+ 1823  q
+ 1824  make pdf
+ 1825  make pdf
+ 1826  pwd
+ 1827  cd Documents/
+ 1828  ls
+ 1829  cd ferit/
+ 1830  ls
+ 1831  cd psa-pcb/
+ 1832  ls
+ 1833  git clone git@github.com:Mive82/ugrs-docs.git
+ 1834  ls
+ 1835  cd ugrs-docs/
+ 1836  ls
+ 1837  git status
+ 1838  git checkout -b ib_translation
+ 1839  git status
+ 1840  subl .
+ 1841  ls
+ 1842  make clean
+ 1843  make pdf
+ 1844  sudo apt-get install texlive-xetex
+ 1845  make pdf
+ 1846  make pdf main
+ 1847  sudo apt-get install texlive
+ 1848  make clean
+ 1849  make pdf main
+ 1850  make clean
+ 1851  make pdf
+ 1852  sudo apt-get install texlive-bibtex-extra biber
+ 1853  make clean
+ 1854  make pdf
+ 1855  make clean
+ 1856  make pdf
+ 1857  make clean
+ 1858  make pdf
+ 1859  make clean
+ 1860  make pdf
+ 1861  make clean
+ 1862  make pdf
+ 1863  make clean
+ 1864  make pdf
+ 1865  make clean
+ 1866  make pdf
+ 1867  udo apt install ttf-mscorefonts-installer
+ 1868  sudo apt install ttf-mscorefonts-installer
+ 1869  make clean
+ 1870  make pdf
+ 1871  make clean
+ 1872  make pdf
+ 1873  make clean
+ 1874  make pdf
+ 1875  make clean
+ 1876  make pdf
+ 1877  git status
+ 1878  git add *
+ 1879  git commit -m "added croatian docs"
+ 1880  git push origin ib_translation 
+ 1881  make clean
+ 1882  make pdf
+ 1883  subl .
+ 1884  make pdf
+ 1885  git status
+ 1886  git add sections/
+ 1887  git add main.tex
+ 1888  git add main.pdf
+ 1889  git commit -m "a few touch-ups"
+ 1890  git push origin ib_translation 
+ 1891  git pull origin ib_translation 
+ 1892  make pdf
+ 1893  subl .
+ 1894  make pdf
+ 1895  subl .
+ 1896  make pdf
+ 1897  cd Documents/
+ 1898  scp -r . braja@192.168.1.51:/home/braja/Documents/erit/psa-pcb/psa-pcb-docs/psa-pcb/ugrs-docs
+ 1899  ssh-keygen -f "/home/braja/.ssh/known_hosts" -R "192.168.1.51"
+ 1900  scp -r . braja@192.168.1.51:/home/braja/Documents/erit/psa-pcb/psa-pcb-docs/psa-pcb/ugrs-docs
+ 1901  scp -r braja@192.168.1.51:/home/braja/Documents/erit/psa-pcb/psa-pcb-docs/psa-pcb/ugrs-docs .
+ 1902  scp -r braja@192.168.1.51:/home/braja/Documents/ferit/psa-pcb/psa-pcb-docs/psa-pcb/ugrs-docs .
+ 1903  ls
+ 1904  cd ugrs-docs/
+ 1905  git status
+ 1906  ls
+ 1907  make clean
+ 1908  make pd
+ 1909  make pdf
+ 1910  git push origin ib_translation 
+ 1911  ping www.etfos.unios.hr
+ 1912  exit
+ 1913  subl .
+ 1914  grep -r "RAMB36E1" .
+ 1915  grep -r "RAMB36E1" .
+ 1916  grep -r "entity RAMB36E1" .
+ 1917  grep -r "RAMB36E1" .
+ 1918  grep -r "RAMB36E1" . > out.txt
+ 1919  subl out.txt 
+ 1920  grep -r " RAMB36E1 is" .
+ 1921  lsusb
+ 1922  alsa -l
+ 1923  cd Documents/ferit/
+ 1924  ls
+ 1925  cd lv2_strojno/
+ 1926  ls
+ 1927  sudo apt install python3-sklean
+ 1928  sudo apt install python3-sklearn
+ 1929  touch main.py
+ 1930  subl main.py 
+ 1931  python3 main.py 
+ 1932  mv main.py main1.py 
+ 1933  cp main1.py main2.py
+ 1934  ls
+ 1935  subl main2.py 
+ 1936  python3 main2.py 
+ 1937  ls
+ 1938  subl .
+ 1939  python3 main1.py 
+ 1940  mv main1.py logreg_bin.py
+ 1941  ls
+ 1942  mv main2.py logreg_multi.py
+ 1943  clear
+ 1944  python3 logreg_bin.py 
+ 1945  python3 logreg_multi.py 
+ 1946  subl .
+ 1947  python3 logreg_bin.py 
+ 1948  cd Documents/
+ 1949  ls
+ 1950  mkdir mislav
+ 1951  git clone https://github.com/Mive82/psa-pcb.git
+ 1952  ls
+ 1953  cd psa-pcb/
+ 1954  ls
+ 1955  git checkout -b ib_rev2
+ 1956  git status
+ 1957  git add ECU_comms.kicad_sch 
+ 1958  git add ESP32_WROOM.kicad_sch 
+ 1959  git add main.kicad_sch 
+ 1960  git add power.kicad_sch 
+ 1961  subl .
+ 1962  git status
+ 1963  git add README.md 
+ 1964  git add power.kicad_sch 
+ 1965  git commit -m "implemented the changes from 'Board defects'"
+ 1966  git push origin ib_rev2 
+ 1967  git remote list
+ 1968  git remote set-url origin git@github.com:Mive82/psa-pcb.git
+ 1969  git push origin ib_rev2 
+ 1970  CD ..
+ 1971  cd ..
+ 1972  cd ferit/
+ 1973  mkdir lv3_strojno
+ 1974  ls
+ 1975  cd lv3_strojno/
+ 1976  ls
+ 1977  touch main.py
+ 1978  subl .
+ 1979  python3 main.py 
+ 1980  cat ../lv2_strojno/logreg_bin.py 
+ 1981  python3 main.py 
+ 1982  python3 pca.py 
+ 1983  cd Documents/
+ 1984  ls
+ 1985  cd ferit/
+ 1986  ls
+ 1987  mkdir lv4_strojno
+ 1988  mv Vjezba_4.pdf lv4_strojno/
+ 1989  cd lv4_strojno/
+ 1990  ls
+ 1991  touch main.py
+ 1992  subl .
+ 1993  touch k_means.py
+ 1994  touch elbow.py
+ 1995  python3 kmeans.py 
+ 1996  python3 kmeans_elbow.py 
+ 1997  cd Documents/ferit/lv4_strojno/
+ 1998  python3 kmeans_elbow.py 
+ 1999  cd Documents/ferit/lv4_strojno/
+ 2000  python3 kmeans_elbow.py 
+ 2001  cd Documents/
+ 2002  cd ferit/
+ 2003  mkdir linux_herceg
+ 2004  cd linux_herceg/
+ 2005  ping 8.8.8.8
+ 2006  git --version
+ 2007  mkdir git_course
+ 2008  cd git_course/
+ 2009  git init
+ 2010  touch main.c
+ 2011  git status
+ 2012  git add main.c main.c 
+ 2013  git commit -m "first commit"
+ 2014  nano main.c 
+ 2015  git status
+ 2016  git add main.c 
+ 2017  git checkout main.c
+ 2018  cat main.c 
+ 2019  git status
+ 2020  git reset main.c
+ 2021  git status
+ 2022  git add main.c
+ 2023  nano main.c
+ 2024  git status
+ 2025  git checkout main.c
+ 2026  git status
+ 2027  git diff --cached
+ 2028  gitk
+ 2029  git lob
+ 2030  git log
+ 2031  nano main.c 
+ 2032  git add main.c
+ 2033  git commit -m "third alteration, second commit"
+ 2034  git log
+ 2035  git checkout b214f2c7a0546cafcdd474a0fb1485ceb8e1277c
+ 2036  cat main.c 
+ 2037  git log
+ 2038  git checkout b214f2c7a0546cafcdd474a0fb1485ceb8e1277c
+ 2039  git log
+ 2040  cat main.c 
+ 2041  git checkout master 
+ 2042  git log
+ 2043  cat main.c 
+ 2044  git checkout 6c5f4637773fb1852c438a12d134264c1bac4792
+ 2045  cat main.c 
+ 2046  git checkout master
+ 2047  cat main.c 
+ 2048  nano main.c
+ 2049  git add main.c
+ 2050  git commit -m "this is going to be reverted"
+ 2051  git log
+ 2052  git revert HEAD --no-edit
+ 2053  git log
+ 2054  cat main.c
+ 2055  git reset b214f2c7a0546cafcdd474a0fb1485ceb8e1277c --hard
+ 2056  git log
+ 2057  git commit --amend
+ 2058  git log
+ 2059  nano main.c 
+ 2060  git add main.c 
+ 2061  git commit -m "I'm going to change this message"
+ 2062  git commit --amend
+ 2063  git log
+ 2064  mkdir src
+ 2065  git mv main.c src/
+ 2066  ls
+ 2067  ls -la
+ 2068  cd src/
+ 2069  ls
+ 2070  git status
+ 2071  git commit -m "moved the file to dir"
+ 2072  git logp
+ 2073  git log
+ 2074  git checkout -b dev1
+ 2075  git branch
+ 2076  nano main.c 
+ 2077  git add main.c
+ 2078  git commit -m "did sth on dev1"
+ 2079  git log
+ 2080  git log master
+ 2081  git checkout master
+ 2082  nano main.c 
+ 2083  touch Readme.txt
+ 2084  git add Readme.txt 
+ 2085  git checkout -m "this is going to make things compolicated :)"
+ 2086  git checkout -m "this is going to make things compolicated"
+ 2087  git commit -m "this is going to create merge conflicts"
+ 2088  git checkout dev1 
+ 2089  git rebase master
+ 2090  git log
+ 2091  nano main.c 
+ 2092  git add main.c
+ 2093  git status
+ 2094  git commit -m "added second change on dev1"
+ 2095  git checkout master
+ 2096  git checkout -b dev2
+ 2097  nano main.c 
+ 2098  git lo
+ 2099  git log
+ 2100  ls
+ 2101  git branch
+ 2102  git rebase dev1
+ 2103  git status
+ 2104  cat main.c 
+ 2105  git diff --cached
+ 2106  git add main.c
+ 2107  git commit -m "altered main.c"
+ 2108  git rebase dev1
+ 2109  git status
+ 2110  nano main.c 
+ 2111  git rebase --continue
+ 2112  git add main.c 
+ 2113  git rebase --continue
+ 2114  git rebase --continue --no-edit
+ 2115  git rebase --continue
+ 2116  git log
+ 2117  gitk
+ 2118  git checkout master
+ 2119  git checkout -b dev3
+ 2120  nano main.c 
+ 2121  git add main.c 
+ 2122  git commit -m "dev3 alteration"
+ 2123  git checkout dev1
+ 2124  git merge dev3
+ 2125  nano main.c 
+ 2126  git add main.c 
+ 2127  git status
+ 2128  git commit
+ 2129  git log
+ 2130  git checkout dev3
+ 2131  git rebase dev1
+ 2132  cat main.c 
+ 2133  git branc
+ 2134  git branch
+ 2135  git log
+ 2136  git reset f6f922c33fd88f5ef915cdf135a9f73f57cc4a84 --hard
+ 2137  git log
+ 2138  git checkout dev3
+ 2139  git checkout dev1
+ 2140  git rebase dev3
+ 2141  nano main.c 
+ 2142  git lo
+ 2143  git log
+ 2144  git reset f6f922c33fd88f5ef915cdf135a9f73f57cc4a84 --hard
+ 2145  git log
+ 2146  git reset f6f922c33fd88f5ef915cdf135a9f73f57cc4a84 --hard
+ 2147  git reset 38d0c8 --hard
+ 2148  git log
+ 2149  git branch
+ 2150  git commit
+ 2151  git branch
+ 2152  git rebase --abort
+ 2153  git branch
+ 2154  git log
+ 2155  git branch
+ 2156  git rebase dev3
+ 2157  nano main.c 
+ 2158  git commit
+ 2159  nano main.c 
+ 2160  git status
+ 2161  git add main.c 
+ 2162  git commit
+ 2163  git status
+ 2164  git rebase --continue
+ 2165  git status
+ 2166  git add main.c
+ 2167  git rebase --continue
+ 2168  git status
+ 2169  git branch
+ 2170  git log
+ 2171  cat main.c 
+ 2172  nano main.c 
+ 2173  git log
+ 2174  git checout dev3
+ 2175  git checkout dev3
+ 2176  git status
+ 2177  git restore main.c
+ 2178  git checkout dev3
+ 2179  git rebase dev1
+ 2180  git branch
+ 2181  git checkout dev1
+ 2182  git log
+ 2183  git reset 38d0c8 --hard
+ 2184  git branch
+ 2185  git checkout dev3
+ 2186  git rebase dev1
+ 2187  git checkout dev1
+ 2188  git checkout dev3
+ 2189  git log
+ 2190  git checkout dev1
+ 2191  git cherry-pick 591ca193f8b519e38340e4bee07921a43f21cc01
+ 2192  nano main.c 
+ 2193  cd ..
+ 2194  git checkout master
+ 2195  git status
+ 2196  git add src/main.c 
+ 2197  git commit --amend --no-edit
+ 2198  git cherry-pick --abort
+ 2199  git status
+ 2200  git checkout master
+ 2201  git push --set-upstream git@github.com:Brajinovic/git_course.git master
+ 2202  git remote add origin git@github.com:Brajinovic/git_course.git master
+ 2203  git remote add origin git@github.com:Brajinovic/git_course.git
+ 2204  git push --all -u
+ 2205  git checkout dev1
+ 2206  nano main
+ 2207  cd src/
+ 2208  nano main.c 
+ 2209  git add main.c 
+ 2210  git commit -m "testing"
+ 2211  git push
+ 2212  cd ../..
+ 2213  ls
+ 2214  mkdir test_dir
+ 2215  cd test_dir/
+ 2216  git clone git@github.com:Brajinovic/git_course.git
+ 2217  cd git_course/
+ 2218  git checkout -b lv1
+ 2219  history > ivan_brajinovic.txt
